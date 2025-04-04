@@ -1,3 +1,7 @@
+# 欢迎
+访问以下站点：
+- <a href="https://google.com" target="_blank">Google</a>
+- <a href="https://baidu.com" target="_blank">Baidu</a>
 ### 为防止域名被拦截或限制打开，强烈推荐chrome、edge或yandex浏览器
 ## [点击下载chrome浏览器](https://www.google.cn/chrome)
 ## [点击下载edge浏览器](https://www.microsoft.com/zh-cn/edge/download)
