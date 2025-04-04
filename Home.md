@@ -4,7 +4,7 @@
 ## [点击下载yandex浏览器](https://browser.yandex.com/)
 ## 视频大全
 ## 肉铺视频地址
-## <a href="https://rroupu3.xyz" target="_blank">1</a>
+## https://rroupu3.xyz
 ## 乱伦汇地址
 ## https://llhspc.xyz
 ## 91色网地址
