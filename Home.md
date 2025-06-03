@@ -13,7 +13,7 @@
 ### 偷拍小幼女
 ### <a href="https://rswspb.xyz" target="_blank">https://rswspb.xyz</a>
 ### 我要黑料
-### <a href="https://wyhlspb.xyz<" target="_blank">https://wyhlspb.xyz</a>
+### <a href="https://wyhlspb.xyz" target="_blank">https://wyhlspb.xyz</a>
 ### 在线爆料网
 ### <a href="https://baolwspc.xyz" target="_blank">https://baolwspc.xyz</a>
 ### 高中生
